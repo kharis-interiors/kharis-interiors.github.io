@@ -136,16 +136,16 @@ h2 { font-size: clamp(30px, 4vw, 44px); }
 .social a:hover { color: #9CC9EA; border-color: #9CC9EA; }
 .social svg { width: 20px; height: 20px; }
 .contact-list dt { font-size: 11px; letter-spacing: .25em; text-transform: uppercase; color: #9CC9EA; font-weight: 700; }
-.contact-list dd { margin: 0; font-size: 18px; }
-.contact-list a { text-decoration: none; }
+.contact-list dd { margin: 0; font-size: 18px; color: #fff; }
+.contact-list a { text-decoration: none; color: #fff; }
 .contact-list a:hover { color: #9CC9EA; }
 
 /* footer */
-.site-footer { background: var(--ink); color: #B9C3D0; padding: 36px 0; font-size: 13px; }
+.site-footer { background: var(--ink); color: #fff; padding: 36px 0; font-size: 13px; }
 .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
 .footer-inner img { height: 40px; width: auto; }
 .footer-inner p { margin: 0; letter-spacing: .12em; text-transform: uppercase; font-size: 11px; }
-.footer-inner .copy { text-transform: none; letter-spacing: 0; font-size: 13px; }
+.footer-inner .copy { text-transform: none; letter-spacing: 0; font-size: 13px; color: #fff; }
 
 /* lightbox */
 .lightbox { position: fixed; inset: 0; background: rgba(14, 26, 43, .92); display: grid; place-items: center; z-index: 100; padding: 30px; }

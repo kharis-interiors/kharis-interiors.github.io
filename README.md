@@ -91,5 +91,5 @@ and follow GitHub's instructions for the DNS records at your domain provider.
 Then replace `https://kharis-interiors.github.io` with the new address in `index.html`, `robots.txt` and `sitemap.xml`.
 
 ---
-**Contact on the site:** +234 813 254 2031 (WhatsApp) · Kharisnwosu@gmail.com ·
+**Contact on the site:** +234 813 2542 031 (WhatsApp) · Kharisnwosu@gmail.com ·
 Instagram @kharis_essentials_interiors · Facebook: Kharis Essentials and Interiors
